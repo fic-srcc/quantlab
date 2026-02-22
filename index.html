@@ -1542,13 +1542,29 @@ input[type="range"]::-moz-range-thumb {
 .param-name { color: var(--text-muted); }
 .param-val { color: var(--text-primary); font-family: var(--font-display); font-weight: 500; }
 .model-detail-close {
-  margin-top: 16px; font-family: var(--font-display); font-size: 11px; font-weight: 500;
-  letter-spacing: 1px; text-transform: uppercase; padding: 6px 14px;
+  margin-top: 16px; font-family: var(--font-display); font-size: 12px; font-weight: 500;
+  letter-spacing: 0.5px; text-transform: uppercase; padding: 8px 16px;
   border: 1px solid var(--border-subtle); border-radius: var(--radius-btn);
   background: transparent; color: var(--text-muted); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
   transition: border-color 0.3s, color 0.3s;
 }
 .model-detail-close:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
+.model-detail-actions {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.model-detail-actions .scenario-btn,
+.model-detail-actions .model-detail-close {
+  margin-top: 0;
+  line-height: 1;
+}
+.model-detail-actions .scenario-btn {
+  text-decoration: none;
+}
 .model-card.expanded { grid-column: 1 / -1; }
 @media (max-width: 768px) { .model-detail-content { grid-template-columns: 1fr; } }
 
@@ -1610,9 +1626,9 @@ input[type="range"]::-moz-range-thumb {
 <!-- Navigation -->
 <nav class="main-nav" id="mainNav">
   <div class="nav-inner">
-    <a href="#" class="nav-logo">FIC <span>SRCC</span></a>
+    <a href="https://www.ficsrcc.in/" class="nav-logo">FIC <span>SRCC</span></a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#hero">Home</a></li>
+      <li><a href="#">Home</a></li>
       <li><a href="#models">Models</a></li>
       <li><a href="#playground">Playground</a></li>
     </ul>
@@ -1711,7 +1727,13 @@ input[type="range"]::-moz-range-thumb {
               <div class="param-row"><span class="param-name">Avg Hold</span><span class="param-val">~11 days</span></div>
             </div>
           </div>
-          <button class="model-detail-close">Close</button>
+          <div class="model-detail-actions">
+            <a href="https://drive.google.com/drive/folders/1eOPg1D_z2klWj9hal2fT5OYyD39cj7gq?usp=sharing" class="scenario-btn" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13,2 13,9 20,9"/></svg>
+              View Python Script
+            </a>
+            <button class="model-detail-close">Close</button>
+          </div>
         </div>
       </div>
 
@@ -1758,7 +1780,13 @@ input[type="range"]::-moz-range-thumb {
               <div class="param-row"><span class="param-name">CAGR</span><span class="param-val">~26.8%</span></div>
             </div>
           </div>
-          <button class="model-detail-close">Close</button>
+          <div class="model-detail-actions">
+            <a href="https://drive.google.com/drive/folders/1eOPg1D_z2klWj9hal2fT5OYyD39cj7gq?usp=sharing" class="scenario-btn" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13,2 13,9 20,9"/></svg>
+              View Python Script
+            </a>
+            <button class="model-detail-close">Close</button>
+          </div>
         </div>
       </div>
 
@@ -1805,7 +1833,9 @@ input[type="range"]::-moz-range-thumb {
               <div class="param-row"><span class="param-name">Rebalance</span><span class="param-val">Quarterly</span></div>
             </div>
           </div>
-          <button class="model-detail-close">Close</button>
+          <div class="model-detail-actions">
+            <button class="model-detail-close">Close</button>
+          </div>
         </div>
       </div>
 
